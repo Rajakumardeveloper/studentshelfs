@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDENTSHELF - Home</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; line-height: 1.6; }
+        .header { background: #2c3e50; color: white; padding: 1rem; }
+        .nav { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: bold; }
+        .nav-links a { color: white; text-decoration: none; margin-left: 1rem; }
+        .hero { background: #34495e; color: white; text-align: center; padding: 4rem 1rem; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 2rem; }
+        .btn { display: inline-block; background: #e74c3c; color: white; padding: 0.8rem 1.5rem; text-decoration: none; border-radius: 5px; margin: 0.5rem; }
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin: 3rem 0; }
+        .feature-card { background: #f8f9fa; padding: 2rem; border-radius: 8px; text-align: center; }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">STUDENTSHELF</div>
+            <div class="nav-links">
+                <a href="/">Home</a>
+                <a href="/buy">Buy Books</a>
+                <a href="/sell">Sell Books</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Welcome to STUDENTSHELF</h1>
+        <p>Your campus marketplace for buying and selling textbooks</p>
+        <div style="margin-top: 2rem;">
+            <a href="/buy" class="btn">Browse Books</a>
+            <a href="/sell" class="btn">Sell Your Books</a>
+        </div>
+    </section>
+
+    <div class="container">
+        <section class="features">
+            <div class="feature-card">
+                <h3>💰 Save Money</h3>
+                <p>Buy used textbooks at affordable prices from fellow students</p>
+            </div>
+            <div class="feature-card">
+                <h3>📚 Earn Cash</h3>
+                <p>Sell your old textbooks and make money from books you no longer need</p>
+            </div>
+            <div class="feature-card">
+                <h3>🎓 Student-Friendly</h3>
+                <p>Designed specifically for students by students</p>
+            </div>
+        </section>
+    </div>
+
+    <footer style="background: #2c3e50; color: white; text-align: center; padding: 2rem; margin-top: 3rem;">
+        <p>&copy; 2025 STUDENTSHELF. All rights reserved.</p>
+    </footer>
+</body>
+</html>
